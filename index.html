@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>タイマー</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <img src="images/timer.jpg" alt="タイマーのアイコン" class="app-icon" />
+    <div>
+      <h1>タイマー & ストップウォッチ</h1>
+      <p>シンプルな計測ツール</p>
+    </div>
+  </header>
+  <main class="wrapper">
+    <section class="timer">
+      <h2>カウントダウンタイマー</h2>
+      <input type="number" id="inputMinutes" placeholder="分" min="0" value="1" />
+      <div class="display" id="display">01:00</div>
+      <div class="controls">
+        <button class="start" id="startBtn">開始</button>
+        <button class="pause" id="pauseBtn" disabled>一時停止</button>
+        <button class="reset" id="resetBtn" disabled>リセット</button>
+      </div>
+    </section>
+    <section class="timer">
+      <h2>ストップウォッチ</h2>
+      <div class="display stopwatch-display" id="stopwatchDisplay">00:00.00</div>
+      <div class="controls">
+        <button class="start" id="swStartBtn">スタート</button>
+        <button class="pause" id="swPauseBtn" disabled>ストップ</button>
+        <button class="reset" id="swResetBtn" disabled>リセット</button>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
